@@ -49,6 +49,7 @@ Main contributors; KoleckOLP, gamstat, and negativespinner
 ## Related
 
   * https://github.com/ProjectorRays/ProjectorRays - Decompiler for Macromedia Shockwave/Macromedia Director/Adobe Shockwave/Adobe Director
+  * https://github.com/ruffle-rs/ruffle (note Flash, not Shockwave)
 
 ## Reverse Engineering Notes
 
