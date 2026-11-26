@@ -16,6 +16,8 @@ This can be cleared by deleting the `Prefs` directory (contents).
 
     del Prefs\Xvl.txt Prefs\Xvlesp.txt Prefs\Xrecord.txt
 
+Looks like resume may work once an episode has completed.
+
 ## What is Masq?
 
 Masq (2002) by https://www.crunchbase.com/person/javier-maldonado-c62b
